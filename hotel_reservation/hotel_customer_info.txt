@@ -1,0 +1,38 @@
+
+
+1 Customer information: 
+Customer name: hafsa
+Customer address: ha
+Customer phone no: 02383422189
+Customer room no: 40
+
+1 Customer information: 
+Customer name: hafsa
+Customer address: agj
+Customer phone no: 098765432
+Customer room no: 48
+
+2 Customer information: 
+Customer name: hfkkopr
+Customer address: fd
+Customer phone no: 23
+Customer room no: 97
+
+3 Customer information: 
+Customer name: r
+Customer address: e
+Customer phone no: 3
+Customer room no: 33
+
+1 Customer information: 
+Customer name: hafsa
+Customer address: abif
+Customer phone no: 345
+Customer room no: 27
+
+1 Customer information: 
+Customer name: Hafsa
+Customer address: Abid colony
+Customer phone no: 03229876452
+Customer room no: 59
+
